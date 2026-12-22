@@ -1,50 +1,124 @@
-# Welcome to your Expo app 👋
+# AgroConnect Africa — AgriTech & Innovation numérique
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Présentation du projet
 
-## Get started
+AgroConnect Africa est un projet académique collaboratif visant à favoriser le développement du secteur agricole en Afrique grâce aux technologies numériques.
 
-1. Install dependencies
+La plateforme a pour ambition de faciliter les interactions entre les agriculteurs, les entreprises agricoles et les investisseurs.
 
-   ```bash
-   npm install
-   ```
+## Contexte et problématique
 
-2. Start the app
+Le secteur agricole africain représente un levier important de développement économique et social.
 
-   ```bash
-   npx expo start
-   ```
+AgroConnect Africa vise à répondre à plusieurs enjeux :
 
-In the output, you'll find options to open the app in a
+- Faciliter l'accès aux opportunités agricoles.
+- Favoriser la mise en relation des acteurs du secteur.
+- Améliorer l'accès à l'information.
+- Encourager les investissements dans le secteur agricole.
+- Accompagner la transformation numérique de l'agriculture en Afrique.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Objectifs du projet
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- Concevoir une plateforme numérique dédiée au secteur agricole.
+- Proposer une interface mobile accessible et intuitive.
+- Faciliter les échanges entre les différents acteurs.
+- Valoriser les opportunités agricoles.
+- Contribuer à l'innovation numérique en Afrique.
 
-## Get a fresh project
+## Périmètre du dépôt
 
-When you're ready, run:
+Ce dépôt contient uniquement la partie front-end de l'application mobile AgroConnect Africa.
 
-```bash
-npm run reset-project
+Le back-end du projet n'est pas inclus dans ce dépôt.
+
+## Mon rôle et mes contributions
+
+Projet académique réalisé au sein d'une équipe de quatre personnes.
+
+Mes principales contributions :
+
+- Coordination de l'équipe projet.
+- Analyse des besoins et définition des objectifs.
+- Participation à la conception de la solution.
+- Conception des interfaces utilisateur.
+- Participation au développement de l'application.
+- Contribution à la réflexion sur la gestion et l'exploitation des données.
+
+## Technologies utilisées
+
+| Domaine | Technologies |
+|---|---|
+| Développement mobile | Expo |
+| Programmation | TypeScript, JavaScript |
+| Navigation | Routage basé sur les fichiers |
+| Interface utilisateur | Composants réutilisables |
+| Gestion des dépendances | npm |
+| Qualité du code | ESLint |
+| Versionnement | Git, GitHub |
+
+## Structure du dépôt
+
+```text
+AgroConnectAfrica/
+│
+├── app/               # Écrans et navigation
+├── assets/images/     # Ressources visuelles
+├── components/        # Composants réutilisables
+├── constants/         # Constantes de l'application
+├── hooks/             # Hooks personnalisés
+├── scripts/           # Scripts utilitaires
+├── app.json           # Configuration Expo
+├── package.json      # Dépendances du projet
+├── tsconfig.json      # Configuration TypeScript
+└── README.md
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Installation et lancement
 
-## Learn more
+### Prérequis
 
-To learn more about developing your project with Expo, look at the following resources:
+- Node.js
+- npm
+- Expo Go ou un émulateur compatible
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### Installation des dépendances
 
-## Join the community
+```bash
+npm install
+```
 
-Join our community of developers creating universal apps.
+### Lancement de l'application
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+npx expo start
+```
+
+Le fonctionnement des fonctionnalités nécessitant le back-end peut être limité dans cette version.
+
+## Perspectives d'évolution
+
+- Exploitation des données agricoles.
+- Intégration de solutions d'intelligence artificielle.
+- Analyse prédictive des données agricoles.
+- Développement de systèmes de recommandation.
+- Intégration de données météorologiques.
+- Amélioration de l'accessibilité de la plateforme.
+
+## Site vitrine
+
+[Découvrir AgroConnect Africa](https://assitan2004.github.io/site_vitrine_agroconnect/)
+
+## Compétences mobilisées
+
+Gestion de projet · Travail en équipe · Analyse des besoins · Développement mobile · TypeScript · Conception d'interfaces · Innovation numérique · Entrepreneuriat
+
+## Auteur et contributrice
+
+**Assitan Yayi TOURE**
+
+Étudiante en Mastère Data Engineering et Intelligence Artificielle à l'Efrei Paris.
+
+Data Analytics & Data Engineering | Business Intelligence & Artificial Intelligence
+
+[GitHub](https://github.com/Assitan2004) | [LinkedIn](https://www.linkedin.com/in/assitan-yayi-tour%C3%A9-0667902b1/) | [Portfolio](https://assitan2004.github.io/portfolio/)
